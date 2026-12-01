@@ -4,7 +4,7 @@ import { vehicules } from "./vehicules.js";
 
 console.log(vehicules);
 
-const premiereVoiture = vehicules[0];
+const premiereVoiture =vehicules[0];
 console.log("1.1" ,` ${premiereVoiture.marque} ${premiereVoiture.modele} (${premiereVoiture.annee}).(${premiereVoiture.prix}€)`);
 const etat = premiereVoiture.disponible ? "disponible" : "vendu";
 console.log("1.2" , etat);
