@@ -1,5 +1,5 @@
 // Lancer ce fichier dans le terminal : node main.js
-
+console.log("=== Garage de rhonr ===");
 import { vehicules } from "./vehicules.js";
 
 console.log(vehicules);
